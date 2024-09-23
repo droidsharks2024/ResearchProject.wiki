@@ -1,1 +1,3 @@
-Welcome to the ResearchProject wiki!
+Types of sensors:
+
+
